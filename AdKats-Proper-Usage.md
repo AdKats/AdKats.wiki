@@ -11,7 +11,7 @@ All Yell messages will be automatically changed to all caps, so don't worry abou
 Move has been fixed, it will now swap players when they die instead of failing like the default in-game admin.<br/>
 Move, Fmove, and Moveme all use teamswap now, their functions are the same, but internally they use teamswap.<br/>
 Now all player interaction commands MUST have a reason, and will reject your command if no reason is given. Move, Fmove, and Moveme do not require reasons.<br/>
-@report and @admin now require players to have a reason. Prophet's gcp is not set up to use this yet though and will still beep at you with incomplete names and reasons. However AdKats will tell you when you're in-game the full player name and full reason for the report or admin call. 
+@report and @admin now require players to enter a reason and confirm a full player name. Prophet's gcp is not set up to use this yet though and will still beep at you with incomplete names and reasons. However AdKats will tell you when you're in-game the full player name and full reason for the report or admin call. 
 </p>
 <h3>Old Command Usage</h3>
 <p>
@@ -19,15 +19,15 @@ Now you may ONLY use old player interaction commands (Kill, Kick, TBan, or Ban) 
 </p>
 <h3>New Commands and Usage</h3>
 <p>
-Punish Command - currently @punish. This command should be the ONLY command used for player infractions against server rules, besides hacking/glitching. It requires a reason as all other player interaction commands. It will tell you what action was taken against the player once their punishment is calculated. If the action was a TBan or Ban you must put in a ban submission just like before. There is currently a 30 second punishment timeout on players, this is meant to prevent the case where multiple admins see a player commit an infraction and thus punish them multiple times for the same infraction. It will tell you when a punishment timeout is active.
+Punish Command - currently @punish. This command should be the ONLY command used for player infractions against server rules, besides hacking/glitching. It requires a reason as all other player interaction commands. It will tell you what action was taken against the player once their punishment is calculated, and if the action was a TBan or Ban you must put in a ban submission just like before. There is currently a 30 second punishment timeout on players, this is meant to prevent the case where multiple admins see a single player commit an infraction and thus punish them multiple times for the same infraction. It will tell you when a punishment timeout is active.
 </p>
 <p>
-Forgive Command - currently @forgive. This command will forgive the targeted player 1 infraction point. You can use this command after a player's infraction if they say sorry in-game or come to the website to say sorry. It is not required to forgive players, but it is a good gesture available at the discretion of the admin.
+Forgive Command - currently @forgive. This command will forgive the targeted player 1 infraction point. You can use this command if they say sorry in-game for a previous infraction or come to the website to say sorry. It is not required to forgive players, but it is a good gesture available at the discretion of the admin. Forgive requires a reason.
 </p>
 <h2>Admin and TeamSwap Lists</h2>
 <h3>General Info</h3>
 <p>
-All admins and teamswap whitelisted players will have logs in the database now with your exact player names. If you have your name changed you must inform an admin with database access to update your record.<br/>
+All admins and teamswap whitelisted players will have their power access pulled from the database now with their exact player names. If you have your name changed you must inform an admin with database access to update your record.<br/>
 Whenever a player tries to use a command and they don't have access AdKats will re-check the database to see if they have access yet. This means new admins and new whitelisted players will auto-update into AdKats once they are added to the database, no need for a restart.
 </p>
 <h2>All Available In-Game Commands</h2>
