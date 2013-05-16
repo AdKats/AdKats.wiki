@@ -1,6 +1,4 @@
-<p>
 Proper Usage Documentation for the ADK Admin Tool Set.
-</p>
 <h2>General Usage</h2>
 <h3>Old Commands</h3>
 <p>
