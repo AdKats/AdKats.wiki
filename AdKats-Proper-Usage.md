@@ -1,4 +1,3 @@
-<h1>AdKats Proper Usage</h1>
 <p>
 Proper Usage Documentation for the ADK Admin Tool Set.
 </p>
