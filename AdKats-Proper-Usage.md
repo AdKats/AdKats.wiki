@@ -11,7 +11,7 @@ All Yell messages will be automatically changed to all caps, so don't worry abou
 Move has been fixed, it will now swap players when they die instead of failing like the default in-game admin.<br/>
 Move, Fmove, and Moveme all use teamswap now, their functions are the same, but internally they use teamswap.<br/>
 Now all player interaction commands MUST have a reason, and will reject your command if no reason is given.<br/>
-@report and @admin now require players to have a reason. Prophet's gcp is not set up to use this yet though and will still beep at you with incomplete names and reasons. However it will tell you when you're in-game the full player name and full reason for the report or admin call. 
+@report and @admin now require players to have a reason. Prophet's gcp is not set up to use this yet though and will still beep at you with incomplete names and reasons. However AdKats will tell you when you're in-game the full player name and full reason for the report or admin call. 
 </p>
 <h3>Old Command Usage</h3>
 <p>
@@ -28,7 +28,7 @@ Forgive Command - currently @forgive. This command will forgive the targeted pla
 <h3>General Info</h3>
 <p>
 All admins and teamswap whitelisted players will have logs in the database now with your exact player names. If you have your name changed you must inform an admin with database access to update your record.<br/>
-Whenever a player tries to use a command and they don't have access the plugin will re-check the database to see if they are there yet. This means new admins and whitelisted players will auto update into the plugin once they are added to the database, no need for a plugin restart.
+Whenever a player tries to use a command and they don't have access AdKats will re-check the database to see if they have access yet. This means new admins and new whitelisted players will auto-update into AdKats once they are added to the database, no need for a restart.
 </p>
 <h2>All Available In-Game Commands</h2>
 <p>
