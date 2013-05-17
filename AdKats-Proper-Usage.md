@@ -30,6 +30,12 @@ Forgive Command - currently @forgive. This command will forgive the targeted pla
 All admins and teamswap whitelisted players will have their power access pulled from the database now with their exact player names. If you have your name changed you must inform an admin with database access to update your record.<br/>
 Whenever a player tries to use a command and they don't have access AdKats will re-check the database to see if they have access yet. This means new admins and new whitelisted players will auto-update into AdKats once they are added to the database, no need for a restart.
 </p>
+<h2>Bugs and Enhancements</h2>
+<h3>Github Usage</h3>
+<p>
+All bugs found and new features wanted must be submitted on github at this link. https://github.com/ColColonCleaner/AdKats/issues?state=open <br/>
+Any enhancement you want or bugs you find must be submitted there or they will not be acted on, it's not worth keeping things straight between adk sites, teamspeak, and github. Once submissions are there I'll see where I can fit them into the coming releases if it's an enhancement, or fix as soon as possible if it's a bug.
+</p>
 <h2>All Available In-Game Commands</h2>
 <p>
 <u><b>Usage of all commands, including who used them, their targets, and the reason for using them, is logged in the database.<br/><br/>
