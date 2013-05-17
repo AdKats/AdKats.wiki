@@ -33,7 +33,7 @@ Whenever a player tries to use a command and they don't have access AdKats will 
 <h2>Bugs and Enhancements</h2>
 <h3>Github Usage</h3>
 <p>
-All bugs found and new features wanted must be submitted on github at this link. https://github.com/ColColonCleaner/AdKats/issues?state=open <br/>
+All bugs found and new features wanted must be submitted on github at this link. [AdKats Issues](https://github.com/ColColonCleaner/AdKats/issues?state=open) <br/>
 Any enhancement you want or bugs you find must be submitted there or they will not be acted on, it's not worth keeping things straight between adk sites, teamspeak, and github. Once submissions are there I'll see where I can fit them into the coming releases if it's an enhancement, or fix as soon as possible if it's a bug.
 </p>
 <h2>All Available In-Game Commands</h2>
