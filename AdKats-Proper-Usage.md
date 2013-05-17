@@ -1,4 +1,6 @@
-Proper Usage Documentation for the ADK Admin Tool Set. If you are an ADK Admin, read the below document completely. If you have any questions, please contact your superiors. This document will be updated when new rules and policies come about, so stay up to date to avoid penalties.
+Proper Usage Documentation for the ADK Admin Tool Set. 
+
+If you are an ADK Admin, read the below document completely. If you have any questions, please contact your superiors. This document will be updated when new rules and policies come about, so stay up to date to avoid penalties. You can see when this page was last edited at the bottom.
 
 # Command Usage
 
