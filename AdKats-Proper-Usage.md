@@ -159,24 +159,6 @@ Usage of all commands, including who used them, their targets, and the reason fo
 		<td>The in-game command used for sending a message through admin yell to only a specific player.</td>
 	</tr>
 	<tr>
-		<td><b>restart</b></td>
-		<td>None</td>
-		<td>Admin</td>
-		<td>The in-game command used for restarting the round.</td>
-	</tr>
-	<tr>
-		<td><b>nextlevel</b></td>
-		<td>None</td>
-		<td>Admin</td>
-		<td>The in-game command used for running the next map in current rotation, but keep all points and KDRs from this round.</td>
-	</tr>
-	<tr>
-		<td><b>endround</b></td>
-		<td>[US/RU]</td>
-		<td>Admin</td>
-		<td>The in-game command used for ending the current round with a winning team. Either US or RU.</td>
-	</tr>
-	<tr>
 		<td><b>yes</b></td>
 		<td>None</td>
 		<td>All Players</td>
