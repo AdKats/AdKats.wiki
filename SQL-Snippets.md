@@ -34,7 +34,7 @@ WHERE
 ```
 
 # Snippet #2
-If you are running the BFAdminCP and are missing users roles in the assigned_roles table run this query to fix it.
+If you are running the [BFAdminCP](https://github.com/Prophet731/BFAdminCP) and are missing users roles in the assigned_roles table run this query to fix it.
 
 ```SQL
 INSERT INTO assigned_roles (user_id, role_id)
