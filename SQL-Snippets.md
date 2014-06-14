@@ -32,3 +32,13 @@ WHERE
     `ban_endTime` <= UTC_TIMESTAMP();
 
 ```
+
+# Snippet #2
+If you are running the BFAdminCP and are missing users roles in the assigned_roles table run this query to fix it.
+
+```SQL
+INSERT INTO assigned_roles (user_id, role_id)
+SELECT DISTINCT id, 7 AS 'role_id'
+FROM users 
+WHERE NOT EXISTS (SELECT user_id FROM assigned_roles WHERE users.id = assigned_roles.user_id)
+```
